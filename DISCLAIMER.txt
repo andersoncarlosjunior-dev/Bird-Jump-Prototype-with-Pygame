@@ -1,0 +1,18 @@
+
+Declaração de Finalidade Estudantil
+
+Este projeto é uma implementação **educacional** do jogo "Flappy Bird", desenvolvida utilizando **Python e Pygame**.  
+
+Objetivo
+- Praticar **programação orientada a objetos**  
+- Demonstrar habilidades de **organização de código**  
+- Servir como **portfólio profissional** para o mercado de trabalho  
+
+## Limitações
+- Não utiliza sprites, imagens ou sons oficiais do jogo original  
+- Criado apenas para **exercício acadêmico** e **demonstração técnica**  
+
+## Aviso
+Este repositório **não possui fins comerciais** e **não deve ser utilizado para lucro**.  
+Todos os direitos do jogo original pertencem aos criadores do Flappy Bird.  
+Este projeto é apenas uma **versão inspirada**, feita para **fins educacionais**.

@@ -49,3 +49,4 @@ python main.py
 
 O jogo abrirá em uma janela do Pygame.
 Use a barra de espaço para fazer o pássaro voar!
+# Bird-Jump-Prototype-with-pygame
